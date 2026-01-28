@@ -1,0 +1,9 @@
+# Ignore everything by default
+*
+
+# Whitelist specific files for the Assignment
+!assignment.py
+!README.md
+!result.csv
+!topsis_graph.png
+!.gitignore
