@@ -1,7 +1,8 @@
 # Evaluation of Pre-trained Text Classification Models using TOPSIS
 
-**Roll Number:** 102303497  
-**Topic:** Text Classification (Roll Numbers ending with 2 or 7)
+**Name:** Keshav Peshawaria
+**Roll Number:** 102303502  
+**Topic:** Text Classification
 
 ## Overview
 This project applies the **TOPSIS** (Technique for Order of Preference by Similarity to Ideal Solution) decision-making method to select the best pre-trained model for text classification tasks. We evaluate 5 popular transformer-based models based on performance and efficiency metrics.
