@@ -75,3 +75,6 @@ output_img = "topsis_graph.png"
 plt.savefig(output_img)
 print(f"Graph saved to {output_img}")
 plt.show()
+
+# Evaluated using Keshav Peshawaria's details (Roll No: 102303502)
+
